@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T23:41",
+ "updated": "2026-11-29T07:28",
  "repos": {
   "DexNom/VIctory": {
    "status": "active",
-   "stars": 1575,
+   "stars": 1601,
    "pushed": "2026-11-27T19:44:12Z"
   },
   "Belobug/VIctory-Belobug-AMD": {
@@ -15,56 +15,50 @@
  "candidates": [
   {
    "repo": "4lwayz/portwatch-vi",
-   "stars": 7300,
-   "pushed": "2026-11-28T21:59:59Z",
+   "stars": 7390,
+   "pushed": "2026-11-29T04:13:18Z",
    "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
   },
   {
    "repo": "ProjectLeonida/mandy",
-   "stars": 3257,
-   "pushed": "2026-11-28T23:30:59Z",
+   "stars": 3356,
+   "pushed": "2026-11-29T07:21:21Z",
    "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI"
   },
   {
    "repo": "DoubleGhosty/cool_fox",
-   "stars": 1110,
-   "pushed": "2026-11-28T23:39:59Z",
+   "stars": 1141,
+   "pushed": "2026-11-29T05:36:53Z",
    "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV"
   },
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 873,
-   "pushed": "2026-11-28T17:59:19Z",
+   "stars": 886,
+   "pushed": "2026-11-29T03:35:03Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
    "repo": "ProjectLeonidaL/leonida",
-   "stars": 579,
-   "pushed": "2026-11-28T22:03:29Z",
+   "stars": 586,
+   "pushed": "2026-11-29T03:31:29Z",
    "desc": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation."
-  },
-  {
-   "repo": "ThatRecompDev/five-star-recomp",
-   "stars": 234,
-   "pushed": "2026-11-28T21:29:43Z",
-   "desc": "Pre-work for a PC port of the Xbox Series GTA VI release: formats, shader translation and an offline console runtime"
   },
   {
    "repo": "3bdalra7manm2o-hub/leonida-gta-vi-recompilation",
    "stars": 212,
-   "pushed": "2026-11-28T23:38:55Z",
+   "pushed": "2026-11-29T06:59:48Z",
    "desc": "Leonida Recompilation: Build the Ultimate GTA VI Experience"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 211,
-   "pushed": "2026-11-28T18:10:27Z",
+   "pushed": "2026-11-29T00:18:55Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 71,
-   "pushed": "2026-11-28T23:41:13Z",
+   "pushed": "2026-11-29T07:26:37Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
@@ -75,15 +69,21 @@
   },
   {
    "repo": "kylepelham/El1xr",
-   "stars": 27,
-   "pushed": "2026-11-28T23:40:23Z",
-   "desc": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. 4K, ~25 fps on an RTX 5090. Fork of AnyXboxX, built on VIctory. GPL-3.0."
+   "stars": 30,
+   "pushed": "2026-11-29T07:06:37Z",
+   "desc": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of "
   },
   {
-   "repo": "Click2x/BananaTheftAuto",
+   "repo": "LuckyHead11/ViceLauncher",
+   "stars": 8,
+   "pushed": "2026-11-29T07:15:43Z",
+   "desc": "Launcher for the public GTA VI PC port projects tracked at portwatch-vi.xyz. Contains no game files; not affiliated with Rockstar Games."
+  },
+  {
+   "repo": "alexec0de/GTA6OptimizationPort",
    "stars": 2,
-   "pushed": "2026-11-28T22:38:24Z",
-   "desc": "Banana Theft Auto: a guided Windows menu built on Leonida (GTA VI recompilation). Full credit to Leonida's authors."
+   "pushed": "2026-11-29T05:15:17Z",
+   "desc": "Неофициальный порт GTA VI нацеленный на слабые компьютеры"
   }
  ]
 }
