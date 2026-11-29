@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T07:28",
+ "updated": "2026-11-29T17:52",
  "repos": {
   "DexNom/VIctory": {
    "status": "active",
-   "stars": 1601,
+   "stars": 1632,
    "pushed": "2026-11-27T19:44:12Z"
   },
   "Belobug/VIctory-Belobug-AMD": {
@@ -15,75 +15,69 @@
  "candidates": [
   {
    "repo": "4lwayz/portwatch-vi",
-   "stars": 7390,
-   "pushed": "2026-11-29T04:13:18Z",
+   "stars": 7563,
+   "pushed": "2026-11-29T15:59:55Z",
    "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
   },
   {
    "repo": "ProjectLeonida/mandy",
-   "stars": 3356,
-   "pushed": "2026-11-29T07:21:21Z",
+   "stars": 3486,
+   "pushed": "2026-11-29T16:52:13Z",
    "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI"
   },
   {
    "repo": "DoubleGhosty/cool_fox",
-   "stars": 1141,
-   "pushed": "2026-11-29T05:36:53Z",
+   "stars": 1178,
+   "pushed": "2026-11-29T16:16:58Z",
    "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV"
   },
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 886,
-   "pushed": "2026-11-29T03:35:03Z",
+   "stars": 902,
+   "pushed": "2026-11-29T16:15:47Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
    "repo": "ProjectLeonidaL/leonida",
-   "stars": 586,
-   "pushed": "2026-11-29T03:31:29Z",
+   "stars": 594,
+   "pushed": "2026-11-29T16:44:55Z",
    "desc": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation."
+  },
+  {
+   "repo": "ThatRecompDev/five-star-recomp",
+   "stars": 233,
+   "pushed": "2026-11-29T16:56:53Z",
+   "desc": "Pre-work for a PC port of the Xbox Series GTA VI release: formats, shader translation and an offline console runtime"
   },
   {
    "repo": "3bdalra7manm2o-hub/leonida-gta-vi-recompilation",
    "stars": 212,
-   "pushed": "2026-11-29T06:59:48Z",
+   "pushed": "2026-11-29T17:41:24Z",
    "desc": "Leonida Recompilation: Build the Ultimate GTA VI Experience"
   },
   {
-   "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-   "stars": 211,
-   "pushed": "2026-11-29T00:18:55Z",
-   "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
+   "repo": "ToLIManl/VIctory-Hydra",
+   "stars": 91,
+   "pushed": "2026-11-29T13:09:58Z",
+   "desc": "Unified multi-fork VIctory D3D12 runtime & shader recompiler for GTA 6 Xbox Series recompilation — combining cool_fox, Neptune_VI, fxceless,"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 71,
-   "pushed": "2026-11-29T07:26:37Z",
+   "stars": 72,
+   "pushed": "2026-11-29T14:51:05Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
-   "repo": "xbbcxvxwe/gta-6-gta6-pc",
-   "stars": 42,
-   "pushed": "2026-11-28T17:57:19Z",
-   "desc": "GTA-6-PC-Version-Port-Reverse-Engineering-ai-emulator-gta6"
-  },
-  {
-   "repo": "kylepelham/El1xr",
-   "stars": 30,
-   "pushed": "2026-11-29T07:06:37Z",
-   "desc": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of "
-  },
-  {
    "repo": "LuckyHead11/ViceLauncher",
-   "stars": 8,
-   "pushed": "2026-11-29T07:15:43Z",
+   "stars": 38,
+   "pushed": "2026-11-29T17:52:19Z",
    "desc": "Launcher for the public GTA VI PC port projects tracked at portwatch-vi.xyz. Contains no game files; not affiliated with Rockstar Games."
   },
   {
-   "repo": "alexec0de/GTA6OptimizationPort",
-   "stars": 2,
-   "pushed": "2026-11-29T05:15:17Z",
-   "desc": "Неофициальный порт GTA VI нацеленный на слабые компьютеры"
+   "repo": "kylepelham/El1xr",
+   "stars": 33,
+   "pushed": "2026-11-29T17:49:39Z",
+   "desc": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of "
   }
  ]
 }
