@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:32",
+ "updated": "2026-12-03T02:19",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,57 +15,57 @@
  "candidates": [
   {
    "repo": "4lwayz/portwatch-vi",
-   "stars": 8085,
-   "pushed": "2026-12-02T02:31:27Z",
+   "stars": 8187,
+   "pushed": "2026-12-03T02:11:11Z",
    "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
   },
   {
-   "repo": "ProjectLeonida/mandy",
-   "stars": 4507,
-   "pushed": "2026-12-02T01:26:00Z",
-   "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI"
-  },
-  {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 974,
-   "pushed": "2026-12-01T21:11:56Z",
+   "stars": 1004,
+   "pushed": "2026-12-02T23:40:09Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
-   "repo": "ProjectLeonidaL/leonida",
-   "stars": 661,
-   "pushed": "2026-12-01T22:19:42Z",
-   "desc": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation."
-  },
-  {
-   "repo": "tshadofr/Leila",
-   "stars": 351,
-   "pushed": "2026-12-02T00:51:16Z",
-   "desc": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher."
+   "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+   "stars": 165,
+   "pushed": "2026-12-02T07:44:29Z",
+   "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "ToLIManl/VIctory-Hydra",
-   "stars": 123,
-   "pushed": "2026-12-01T17:22:49Z",
+   "stars": 132,
+   "pushed": "2026-12-03T01:49:20Z",
    "desc": "Unified multi-fork VIctory D3D12 runtime & shader recompiler for GTA 6 Xbox Series recompilation — combining cool_fox, Neptune_VI, fxceless,"
   },
   {
    "repo": "LuckyHead11/ViceLauncher",
-   "stars": 116,
-   "pushed": "2026-12-02T02:32:01Z",
+   "stars": 125,
+   "pushed": "2026-12-03T00:06:56Z",
    "desc": "Launcher for the public GTA VI PC port projects tracked at portwatch-vi.xyz. Installs, builds and runs them against your own game copy in a "
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 81,
-   "pushed": "2026-12-02T02:32:16Z",
+   "stars": 86,
+   "pushed": "2026-12-03T02:12:13Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
-   "repo": "Deya012/gta6-native-macos-metal-rust",
-   "stars": 17,
-   "pushed": "2026-12-01T15:17:02Z",
-   "desc": "GTA 6 (GTA VI) running natively on macOS with Metal and Rust on Apple Silicon. No Wine, no CrossOver. Unofficial and experimental: reaches t"
+   "repo": "IAmNotSiob/leonida-ce",
+   "stars": 30,
+   "pushed": "2026-12-02T07:45:43Z",
+   "desc": "Leonida CE: community edition of Leonida, GTA VI (Xbox Series) static recompilation, built on your PC from your own copy. GPLv3."
+  },
+  {
+   "repo": "Deya012/VIvid",
+   "stars": 20,
+   "pushed": "2026-12-02T13:29:55Z",
+   "desc": "VIvid: GTA VI running natively on Apple Silicon, with Rust and Metal. No Wine, no CrossOver. Unofficial and experimental: reaches the prolog"
+  },
+  {
+   "repo": "mthblnnn/KovaGTA6",
+   "stars": 3,
+   "pushed": "2026-12-03T00:07:21Z",
+   "desc": "KovaGTA6 - Grand Theft Auto VI Native PC Port (D3D12) | Xbox Unified Memory, 1440p (2K) Series X Quality, Zero Black Textures, Zero-Flicker,"
   }
  ]
 }
