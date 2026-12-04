@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:18",
+ "updated": "2026-12-04T14:51",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,57 +15,99 @@
  "candidates": [
   {
    "repo": "4lwayz/portwatch-vi",
-   "stars": 8372,
-   "pushed": "2026-12-04T03:57:20Z",
+   "stars": 8413,
+   "pushed": "2026-12-04T13:59:23Z",
    "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
   },
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1034,
+   "stars": 1041,
    "pushed": "2026-12-04T01:16:27Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
    "repo": "SailmakerSave/portwatch-vi-toolkit",
-   "stars": 209,
+   "stars": 208,
    "pushed": "2026-12-04T01:04:20Z",
    "desc": "Community fork of portwatch-vi — daily tracking of GTA VI PC recompilation and emulation efforts, shipped as a portable desktop tracker with"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 166,
-   "pushed": "2026-12-03T10:00:21Z",
+   "pushed": "2026-12-04T07:19:25Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
-   "repo": "LuckyHead11/ViceLauncher",
-   "stars": 132,
-   "pushed": "2026-12-04T04:17:54Z",
-   "desc": "Launcher for the public GTA VI PC port projects tracked at portwatch-vi.xyz. Installs, builds and runs them against your own game copy in a "
+   "repo": "ToLIManl/VIctory-Hydra",
+   "stars": 165,
+   "pushed": "2026-12-03T01:49:20Z",
+   "desc": "Unified multi-fork VIctory D3D12 runtime & shader recompiler for GTA 6 Xbox Series recompilation — combining cool_fox, Neptune_VI, fxceless,"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 88,
-   "pushed": "2026-12-04T04:09:44Z",
+   "stars": 89,
+   "pushed": "2026-12-04T14:12:09Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
-   "repo": "ProtectorProvide71/gta-6-pc-port",
-   "stars": 65,
-   "pushed": "2026-12-04T04:10:05Z",
-   "desc": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x"
+   "repo": "ProjectLeonida/Mandy-MacOS",
+   "stars": 58,
+   "pushed": "2026-12-04T13:52:08Z",
+   "desc": "VIctory-based MacOS port of GTA VI. Contains no game files."
   },
   {
-   "repo": "ProjectLeonida/Mandy-MacOS",
-   "stars": 55,
-   "pushed": "2026-12-04T02:53:12Z",
-   "desc": "VIctory-based MacOS port of GTA VI. Contains no game files."
+   "repo": "FloodJourneyman/GTA6-PC-Port-Project",
+   "stars": 42,
+   "pushed": "2026-12-04T13:27:46Z",
+   "desc": "GTA 6 Vice City PC Port lets readers explore Windows port research covering graphics, hardware performance, input, and runtime behavior."
+  },
+  {
+   "repo": "ColorsGateThrive/GTA6-PC-Port-Research",
+   "stars": 42,
+   "pushed": "2026-12-04T13:27:16Z",
+   "desc": "GTA 6 PC Port Research examines Windows desktop porting, rendering, performance, input, and compatibility concepts."
+  },
+  {
+   "repo": "NeutronDustPillage/GTA6-Leonida-PC-Research",
+   "stars": 41,
+   "pushed": "2026-12-04T13:28:14Z",
+   "desc": "GTA 6 Vice City PC Port explores Windows porting concepts, including graphics, performance, controllers, and runtime compatibility."
+  },
+  {
+   "repo": "GreenMaharajaCount/GTA6-Vice-City-Port-Research",
+   "stars": 40,
+   "pushed": "2026-12-04T13:27:52Z",
+   "desc": "GTA 6 Vice City PC Port explores Windows desktop porting concepts and research into graphics, input, performance, and runtime compatibility."
+  },
+  {
+   "repo": "exascholarstrike/GTA6-Vice-City-Windows-Project",
+   "stars": 40,
+   "pushed": "2026-12-04T13:27:40Z",
+   "desc": "GTA 6 Vice City PC Port is an unofficial project exploring desktop porting, Windows compatibility, graphics, and performance research."
+  },
+  {
+   "repo": "hyperkomododevastate/GTA6-Windows-PC-Port",
+   "stars": 39,
+   "pushed": "2026-12-04T13:28:09Z",
+   "desc": "GTA 6 Vice City PC Port investigates Windows desktop graphics, performance, input, and runtime topics for a potential PC port."
+  },
+  {
+   "repo": "Centiwithincrucible/GTA6-Vice-City-PC-Port",
+   "stars": 38,
+   "pushed": "2026-12-04T13:27:22Z",
+   "desc": "GTA 6 Vice City PC Port explores Windows porting concepts, graphics, performance, input, and runtime compatibility for desktop players and r"
+  },
+  {
+   "repo": "cyanartisanhole/GTA6-Windows-Port-Research",
+   "stars": 37,
+   "pushed": "2026-12-04T13:27:20Z",
+   "desc": "GTA 6 Vice City PC Port investigates Windows desktop graphics, input, runtime, and performance considerations for a potential port."
   },
   {
    "repo": "luannzin/port-gellhorn",
    "stars": 5,
-   "pushed": "2026-12-04T03:39:07Z",
-   "desc": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB of RAM. About 25 fps rendered, up to 40 shown "
+   "pushed": "2026-12-04T13:41:01Z",
+   "desc": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB of RAM. About 27 fps rendered, up to 40 shown "
   }
  ]
 }
