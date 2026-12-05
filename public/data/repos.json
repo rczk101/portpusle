@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:47",
+ "updated": "2026-12-05T18:00",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,21 +15,15 @@
  "candidates": [
   {
    "repo": "4lwayz/portwatch-vi",
-   "stars": 8487,
-   "pushed": "2026-12-05T07:31:31Z",
+   "stars": 8530,
+   "pushed": "2026-12-05T17:27:43Z",
    "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
   },
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1054,
-   "pushed": "2026-12-04T01:16:27Z",
+   "stars": 1057,
+   "pushed": "2026-12-05T08:16:35Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
-  },
-  {
-   "repo": "tshadofr/Leila",
-   "stars": 662,
-   "pushed": "2026-12-05T05:18:37Z",
-   "desc": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher."
   },
   {
    "repo": "naziraseraezra/Gta6-port",
@@ -45,32 +39,26 @@
   },
   {
    "repo": "ToLIManl/VIctory-Hydra",
-   "stars": 171,
+   "stars": 179,
    "pushed": "2026-12-03T01:49:20Z",
    "desc": "Unified multi-fork VIctory D3D12 runtime & shader recompiler for GTA 6 Xbox Series recompilation — combining cool_fox, Neptune_VI, fxceless,"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 166,
-   "pushed": "2026-12-05T06:56:21Z",
+   "pushed": "2026-12-05T16:17:12Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 91,
-   "pushed": "2026-12-05T07:10:41Z",
+   "stars": 94,
+   "pushed": "2026-12-05T17:09:42Z",
    "desc": "An archive of information about the Greater Toronto Area "
-  },
-  {
-   "repo": "ProjectLeonida/Mandy-MacOS",
-   "stars": 67,
-   "pushed": "2026-12-05T07:02:49Z",
-   "desc": "VIctory-based MacOS port of GTA VI. Contains no game files."
   },
   {
    "repo": "ProtectorProvide71/gta-6-pc-port",
    "stars": 62,
-   "pushed": "2026-12-05T06:52:30Z",
+   "pushed": "2026-12-05T17:37:40Z",
    "desc": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x"
   },
   {
