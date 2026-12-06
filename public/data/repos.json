@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:05",
+ "updated": "2026-12-06T07:35",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,14 +15,14 @@
  "candidates": [
   {
    "repo": "4lwayz/portwatch-vi",
-   "stars": 8555,
-   "pushed": "2026-12-06T00:02:32Z",
+   "stars": 8594,
+   "pushed": "2026-12-06T07:30:32Z",
    "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
   },
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1057,
-   "pushed": "2026-12-05T08:16:35Z",
+   "stars": 1063,
+   "pushed": "2026-12-06T07:21:25Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
@@ -33,63 +33,57 @@
   },
   {
    "repo": "ToLIManl/VIctory-Hydra",
-   "stars": 183,
+   "stars": 184,
    "pushed": "2026-12-03T01:49:20Z",
    "desc": "Unified multi-fork VIctory D3D12 runtime & shader recompiler for GTA 6 Xbox Series recompilation — combining cool_fox, Neptune_VI, fxceless,"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 167,
-   "pushed": "2026-12-05T22:58:46Z",
+   "pushed": "2026-12-06T03:51:15Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
-   "repo": "NeutronDustPillage/GTA6-Leonida-PC-Research",
-   "stars": 112,
-   "pushed": "2026-12-05T22:22:59Z",
-   "desc": "GTA 6 Vice City PC Port explores Windows porting concepts, including graphics, performance, controllers, and runtime compatibility."
-  },
-  {
-   "repo": "hyperkomododevastate/GTA6-Windows-PC-Port",
-   "stars": 112,
-   "pushed": "2026-12-05T22:22:47Z",
-   "desc": "GTA 6 Vice City PC Port investigates Windows desktop graphics, performance, input, and runtime topics for a potential PC port."
-  },
-  {
-   "repo": "GreenMaharajaCount/GTA6-Vice-City-Port-Research",
-   "stars": 112,
-   "pushed": "2026-12-05T22:22:40Z",
-   "desc": "GTA 6 Vice City PC Port explores Windows desktop porting concepts and research into graphics, input, performance, and runtime compatibility."
+   "repo": "LuckyHead11/ViceLauncher",
+   "stars": 147,
+   "pushed": "2026-12-06T06:49:36Z",
+   "desc": "Launcher for the public GTA VI PC port projects tracked at portwatch-vi.xyz. Installs, builds and runs them against your own game copy in a "
   },
   {
    "repo": "RoninJournal/GTA6",
-   "stars": 108,
+   "stars": 112,
    "pushed": "2026-12-05T22:23:24Z",
    "desc": "GTA 6 Vice City PC Port explores Windows porting concepts, graphics, performance, input and runtime compatibility for GTA VI."
   },
   {
-   "repo": "Spiritplucherish/GTA-6",
-   "stars": 108,
-   "pushed": "2026-12-05T22:23:24Z",
-   "desc": "GTA 6 Vice City PC Port investigates Windows desktop porting, including rendering, performance, input and runtime topics."
+   "repo": "Guernica4u/GTA6-PC-Port-Archive",
+   "stars": 96,
+   "pushed": "2026-12-06T07:12:22Z",
+   "desc": "An archive of information about the Greater Toronto Area "
   },
   {
-   "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 94,
-   "pushed": "2026-12-05T23:09:46Z",
-   "desc": "An archive of information about the Greater Toronto Area "
+   "repo": "ProjectLeonida/Mandy-MacOS",
+   "stars": 71,
+   "pushed": "2026-12-06T06:04:11Z",
+   "desc": "VIctory-based MacOS port of GTA VI. Contains no game files."
   },
   {
    "repo": "ProtectorProvide71/gta-6-pc-port",
    "stars": 62,
-   "pushed": "2026-12-05T23:32:27Z",
+   "pushed": "2026-12-06T06:51:10Z",
    "desc": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x"
   },
   {
    "repo": "luannzin/port-gellhorn",
    "stars": 8,
-   "pushed": "2026-12-05T23:39:44Z",
+   "pushed": "2026-12-06T06:56:18Z",
    "desc": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. About 27 fps rendered (22 in release 0.1."
+  },
+  {
+   "repo": "mthblnnn/KovaGTA6",
+   "stars": 4,
+   "pushed": "2026-12-06T00:22:31Z",
+   "desc": "KovaGTA6 - Grand Theft Auto VI Native PC Port (D3D12) | Xbox Unified Memory, 1440p (2K) Series X Quality, Zero Black Textures, Zero-Flicker,"
   }
  ]
 }
