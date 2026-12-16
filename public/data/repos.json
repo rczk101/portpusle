@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:25",
+ "updated": "2026-12-16T08:34",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,12 +14,6 @@
  },
  "candidates": [
   {
-   "repo": "AstroRust1010/GTA-6-KytyPS5-GTA6-GTAVI",
-   "stars": 313,
-   "pushed": "2026-12-15T14:31:31Z",
-   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5"
-  },
-  {
    "repo": "pixl27/ProjectReCity",
    "stars": 193,
    "pushed": "2026-12-14T07:34:43Z",
@@ -28,44 +22,38 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-14T22:09:50Z",
+   "pushed": "2026-12-16T07:55:37Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 111,
-   "pushed": "2026-12-15T15:14:39Z",
+   "stars": 113,
+   "pushed": "2026-12-16T08:11:25Z",
    "desc": "An archive of information about the Greater Toronto Area "
-  },
-  {
-   "repo": "LynxFurnish2/GTA-6-KytyPS5-GTA6-GTAVI",
-   "stars": 99,
-   "pushed": "2026-12-15T15:10:09Z",
-   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5"
   },
   {
    "repo": "ProtectorProvide71/gta-6-pc-port",
    "stars": 44,
-   "pushed": "2026-12-15T13:16:07Z",
+   "pushed": "2026-12-16T07:47:09Z",
    "desc": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x"
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 29,
-   "pushed": "2026-12-15T15:23:47Z",
+   "stars": 38,
+   "pushed": "2026-12-16T06:13:54Z",
    "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
   },
   {
-   "repo": "UniteArrowChaos/GTA6-Vice-City-PC-Research",
-   "stars": 3,
-   "pushed": "2026-12-15T09:33:00Z",
-   "desc": "GTA 6 Vice City PC Research explores unofficial Windows porting concepts, including graphics, performance, input and runtime compatibility."
+   "repo": "Hdpjiax/VICE-CORE",
+   "stars": 2,
+   "pushed": "2026-12-16T05:30:30Z",
+   "desc": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & "
   },
   {
-   "repo": "JAlquezar/ScarlettLauncher",
-   "stars": 3,
-   "pushed": "2026-12-15T15:02:24Z",
-   "desc": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-"
+   "repo": "jzvgrow-dot/Xanax",
+   "stars": 2,
+   "pushed": "2026-12-16T06:13:07Z",
+   "desc": "Xanax — independent GTA VI PC port on the vodka architecture. Working 50-60 first, then higher."
   }
  ]
 }
