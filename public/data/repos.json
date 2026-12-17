@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:55",
+ "updated": "2026-12-17T22:06",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,51 +15,57 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1241,
-   "pushed": "2026-12-16T12:51:13Z",
+   "stars": 1245,
+   "pushed": "2026-12-17T21:36:10Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-17T14:11:37Z",
+   "pushed": "2026-12-17T19:37:05Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 98,
-   "pushed": "2026-12-17T17:12:12Z",
+   "pushed": "2026-12-17T19:11:45Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
+   "repo": "OwlIntensify/GTA-6-KytyPS5-GTA6-GTAVI",
+   "stars": 92,
+   "pushed": "2026-12-17T19:45:54Z",
+   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5"
+  },
+  {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 63,
-   "pushed": "2026-12-17T15:30:04Z",
+   "stars": 64,
+   "pushed": "2026-12-17T21:43:04Z",
    "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
-   "repo": "VI-MP/VI-MP",
-   "stars": 48,
-   "pushed": "2026-12-17T17:06:05Z",
-   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
+   "repo": "noburuboer/gta6-no-honor",
+   "stars": 6,
+   "pushed": "2026-12-17T21:24:47Z",
+   "desc": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Se"
   },
   {
    "repo": "lordon1a/rampa",
    "stars": 6,
-   "pushed": "2026-12-17T16:11:22Z",
+   "pushed": "2026-12-17T22:01:05Z",
    "desc": "Rampa: launcher for larp and other GTA VI PC ports (no game files)"
+  },
+  {
+   "repo": "Exanety/vice-menu",
+   "stars": 5,
+   "pushed": "2026-12-17T20:29:06Z",
+   "desc": "Story-mode mod menu for GTA VI on PC ports. Based on Kerosene by ACDevkit."
   },
   {
    "repo": "ProjectReCity/ProjectReCity",
    "stars": 3,
    "pushed": "2026-12-17T15:20:02Z",
    "desc": "Install Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
-  },
-  {
-   "repo": "Hdpjiax/VICE-CORE",
-   "stars": 2,
-   "pushed": "2026-12-17T08:20:45Z",
-   "desc": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & "
   }
  ]
 }
