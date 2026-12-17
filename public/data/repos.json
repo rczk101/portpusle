@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:47",
+ "updated": "2026-12-17T09:51",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,9 +15,15 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1233,
+   "stars": 1237,
    "pushed": "2026-12-16T12:51:13Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
+  },
+  {
+   "repo": "LuckyHead11/ViceLauncher",
+   "stars": 346,
+   "pushed": "2026-12-17T06:55:50Z",
+   "desc": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy, with a built-i"
   },
   {
    "repo": "pixl27/ProjectReCity",
@@ -28,31 +34,25 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-17T00:49:19Z",
+   "pushed": "2026-12-17T06:59:01Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 116,
-   "pushed": "2026-12-17T00:11:46Z",
+   "stars": 98,
+   "pushed": "2026-12-17T09:11:39Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
-   "repo": "tealconjurerspire/GTA-6-KytyPS5-GTA6-GTAVI",
-   "stars": 99,
-   "pushed": "2026-12-16T16:23:24Z",
-   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5"
-  },
-  {
-   "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 48,
-   "pushed": "2026-12-17T00:51:45Z",
-   "desc": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performanc"
+   "repo": "dliedke/gta6master-vodka",
+   "stars": 62,
+   "pushed": "2026-12-17T01:20:39Z",
+   "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "Hdpjiax/VICE-CORE",
    "stars": 2,
-   "pushed": "2026-12-16T21:29:17Z",
+   "pushed": "2026-12-17T08:20:45Z",
    "desc": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & "
   }
  ]
