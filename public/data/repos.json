@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:51",
+ "updated": "2026-12-17T17:55",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,39 +15,45 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1237,
+   "stars": 1241,
    "pushed": "2026-12-16T12:51:13Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
-   "repo": "LuckyHead11/ViceLauncher",
-   "stars": 346,
-   "pushed": "2026-12-17T06:55:50Z",
-   "desc": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy, with a built-i"
-  },
-  {
-   "repo": "pixl27/ProjectReCity",
-   "stars": 194,
-   "pushed": "2026-12-14T07:34:43Z",
-   "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
-  },
-  {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-17T06:59:01Z",
+   "pushed": "2026-12-17T14:11:37Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 98,
-   "pushed": "2026-12-17T09:11:39Z",
+   "pushed": "2026-12-17T17:12:12Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 62,
-   "pushed": "2026-12-17T01:20:39Z",
+   "stars": 63,
+   "pushed": "2026-12-17T15:30:04Z",
    "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
+  },
+  {
+   "repo": "VI-MP/VI-MP",
+   "stars": 48,
+   "pushed": "2026-12-17T17:06:05Z",
+   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
+  },
+  {
+   "repo": "lordon1a/rampa",
+   "stars": 6,
+   "pushed": "2026-12-17T16:11:22Z",
+   "desc": "Rampa: launcher for larp and other GTA VI PC ports (no game files)"
+  },
+  {
+   "repo": "ProjectReCity/ProjectReCity",
+   "stars": 3,
+   "pushed": "2026-12-17T15:20:02Z",
+   "desc": "Install Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "Hdpjiax/VICE-CORE",
