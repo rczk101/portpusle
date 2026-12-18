@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:24",
+ "updated": "2026-12-18T12:47",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,69 +15,51 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1251,
+   "stars": 1254,
    "pushed": "2026-12-17T21:36:10Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
-   "repo": "LuckyHead11/ViceLauncher",
-   "stars": 350,
-   "pushed": "2026-12-18T05:13:59Z",
-   "desc": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy, with a built-i"
+   "repo": "pixl27/ProjectReCity",
+   "stars": 324,
+   "pushed": "2026-12-18T05:48:20Z",
+   "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-18T04:45:11Z",
+   "pushed": "2026-12-18T11:01:50Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 98,
-   "pushed": "2026-12-18T05:11:51Z",
+   "pushed": "2026-12-18T12:12:00Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 95,
-   "pushed": "2026-12-18T04:59:49Z",
+   "pushed": "2026-12-18T12:28:33Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
-   "repo": "OwlIntensify/GTA-6-KytyPS5-GTA6-GTAVI",
-   "stars": 94,
-   "pushed": "2026-12-17T19:45:54Z",
-   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5"
-  },
-  {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 64,
+   "stars": 66,
    "pushed": "2026-12-17T23:42:54Z",
    "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
-   "repo": "VI-MP/VI-MP",
-   "stars": 50,
-   "pushed": "2026-12-18T03:25:09Z",
-   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
-  },
-  {
-   "repo": "noburuboer/gta6-no-honor",
-   "stars": 6,
-   "pushed": "2026-12-17T21:24:47Z",
-   "desc": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Se"
-  },
-  {
-   "repo": "ProjectReCity/ProjectReCity",
-   "stars": 3,
-   "pushed": "2026-12-17T15:20:02Z",
-   "desc": "Install Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
-  },
-  {
-   "repo": "haruzitz/six-apples-launcher",
+   "repo": "Bormotos/Simple-VI",
    "stars": 2,
-   "pushed": "2026-12-18T01:30:46Z",
-   "desc": "Six Apples Launcher for Windows (GTA VI PC) | Real-Time Live Sync across every port, 1-click builds, dual mod store, Steam-style achievement"
+   "pushed": "2026-12-18T11:50:34Z",
+   "desc": "One launcher for every GTA VI PC project: CNF/Larp, VODKA, Clancy, Mothercore, Funk and more. Main page: git.gtahub.st/Bormotos/Simple-VI"
+  },
+  {
+   "repo": "Hdpjiax/VICE-CORE",
+   "stars": 2,
+   "pushed": "2026-12-18T11:37:41Z",
+   "desc": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & "
   }
  ]
 }
