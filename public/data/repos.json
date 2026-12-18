@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:47",
+ "updated": "2026-12-18T19:45",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,27 +14,21 @@
  },
  "candidates": [
   {
-   "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1254,
-   "pushed": "2026-12-17T21:36:10Z",
-   "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
-  },
-  {
    "repo": "pixl27/ProjectReCity",
-   "stars": 324,
+   "stars": 326,
    "pushed": "2026-12-18T05:48:20Z",
    "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-18T11:01:50Z",
+   "pushed": "2026-12-18T17:33:02Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 98,
-   "pushed": "2026-12-18T12:12:00Z",
+   "pushed": "2026-12-18T17:11:58Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
@@ -44,10 +38,22 @@
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
-   "repo": "dliedke/gta6master-vodka",
-   "stars": 66,
-   "pushed": "2026-12-17T23:42:54Z",
-   "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
+   "repo": "VI-MP/VI-MP",
+   "stars": 51,
+   "pushed": "2026-12-18T19:31:51Z",
+   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
+  },
+  {
+   "repo": "AntiDajjal/m0-mod-menu",
+   "stars": 49,
+   "pushed": "2026-12-18T17:22:36Z",
+   "desc": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performanc"
+  },
+  {
+   "repo": "sunsetcomp/LarpX",
+   "stars": 18,
+   "pushed": "2026-12-18T19:35:18Z",
+   "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
    "repo": "Bormotos/Simple-VI",
