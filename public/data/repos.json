@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:00",
+ "updated": "2026-12-19T19:07",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,40 +14,46 @@
  },
  "candidates": [
   {
-   "repo": "pixl27/ProjectReCity",
-   "stars": 328,
-   "pushed": "2026-12-18T05:48:20Z",
-   "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
+   "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+   "stars": 1267,
+   "pushed": "2026-12-19T17:47:39Z",
+   "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
+  },
+  {
+   "repo": "Apparitioniupersist/GTA-VI-PC-PORT",
+   "stars": 543,
+   "pushed": "2026-12-19T15:51:36Z",
+   "desc": "Gta 6 PC Port 2026 pre-configured environment for seamless local workstation deployment."
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-19T13:56:59Z",
+   "pushed": "2026-12-19T18:13:26Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 100,
-   "pushed": "2026-12-19T14:11:54Z",
+   "pushed": "2026-12-19T17:11:37Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 95,
-   "pushed": "2026-12-19T11:50:24Z",
+   "pushed": "2026-12-19T16:54:05Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
-   "repo": "sunsetcomp/LarpX",
-   "stars": 27,
-   "pushed": "2026-12-18T19:35:18Z",
-   "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
+   "repo": "dliedke/gta6master-vodka",
+   "stars": 75,
+   "pushed": "2026-12-19T15:13:35Z",
+   "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
-   "repo": "evaildev/vodka-evail",
-   "stars": 11,
-   "pushed": "2026-12-19T14:25:05Z",
-   "desc": "Evail's DriveHUD (formerly Evail Speedometer): a speedometer in four styles, your GPS route in the HUD and as turn arrows in the world, a ke"
+   "repo": "sunsetcomp/LarpX",
+   "stars": 29,
+   "pushed": "2026-12-19T18:54:10Z",
+   "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
    "repo": "Bormotos/Simple-VI",
@@ -58,7 +64,7 @@
   {
    "repo": "Elgeryy1/ocaso",
    "stars": 2,
-   "pushed": "2026-12-19T14:46:11Z",
+   "pushed": "2026-12-19T18:02:16Z",
    "desc": "Easy launcher for GTA VI PC ports (LarpCity, VODKA, Darner, ReVIctory): one-click setup, a mod store, bring your Xbox/PS5 save, guided co-op"
   }
  ]
