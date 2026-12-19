@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:30",
+ "updated": "2026-12-19T09:14",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -22,44 +22,38 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-18T21:44:42Z",
+   "pushed": "2026-12-19T07:38:11Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 98,
-   "pushed": "2026-12-19T00:11:48Z",
+   "pushed": "2026-12-19T07:11:36Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 95,
-   "pushed": "2026-12-18T21:50:24Z",
+   "pushed": "2026-12-19T04:54:03Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
-   "repo": "sunsetcomp/LarpX",
-   "stars": 19,
-   "pushed": "2026-12-18T19:35:18Z",
-   "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
+   "repo": "dliedke/gta6master-vodka",
+   "stars": 69,
+   "pushed": "2026-12-19T02:14:56Z",
+   "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
-   "repo": "evaildev/vodka-evail",
-   "stars": 8,
-   "pushed": "2026-12-18T21:59:02Z",
-   "desc": "Evail's DriveHUD (formerly Evail Speedometer): a speedometer in four styles, your GPS route in the HUD and as turn arrows in the world, a ke"
+   "repo": "sunsetcomp/LarpX",
+   "stars": 20,
+   "pushed": "2026-12-18T19:35:18Z",
+   "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
    "repo": "Bormotos/Simple-VI",
    "stars": 2,
    "pushed": "2026-12-18T11:50:34Z",
    "desc": "One launcher for every GTA VI PC project: CNF/Larp, VODKA, Clancy, Mothercore, Funk and more. Main page: git.gtahub.st/Bormotos/Simple-VI"
-  },
-  {
-   "repo": "Hdpjiax/VICE-CORE",
-   "stars": 2,
-   "pushed": "2026-12-18T11:37:41Z",
-   "desc": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & "
   }
  ]
 }
