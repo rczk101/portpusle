@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:45",
+ "updated": "2026-12-19T00:30",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,45 +15,39 @@
  "candidates": [
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 326,
+   "stars": 327,
    "pushed": "2026-12-18T05:48:20Z",
    "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-18T17:33:02Z",
+   "pushed": "2026-12-18T21:44:42Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 98,
-   "pushed": "2026-12-18T17:11:58Z",
+   "pushed": "2026-12-19T00:11:48Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 95,
-   "pushed": "2026-12-18T12:28:33Z",
+   "pushed": "2026-12-18T21:50:24Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
-   "repo": "VI-MP/VI-MP",
-   "stars": 51,
-   "pushed": "2026-12-18T19:31:51Z",
-   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
-  },
-  {
-   "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 49,
-   "pushed": "2026-12-18T17:22:36Z",
-   "desc": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performanc"
-  },
-  {
    "repo": "sunsetcomp/LarpX",
-   "stars": 18,
+   "stars": 19,
    "pushed": "2026-12-18T19:35:18Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
+  },
+  {
+   "repo": "evaildev/vodka-evail",
+   "stars": 8,
+   "pushed": "2026-12-18T21:59:02Z",
+   "desc": "Evail's DriveHUD (formerly Evail Speedometer): a speedometer in four styles, your GPS route in the HUD and as turn arrows in the world, a ke"
   },
   {
    "repo": "Bormotos/Simple-VI",
