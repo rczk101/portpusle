@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:07",
+ "updated": "2026-12-19T23:52",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,7 +15,7 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1267,
+   "stars": 1268,
    "pushed": "2026-12-19T17:47:39Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
@@ -28,25 +28,25 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-19T18:13:26Z",
+   "pushed": "2026-12-19T21:57:21Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 100,
-   "pushed": "2026-12-19T17:11:37Z",
+   "pushed": "2026-12-19T23:11:53Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 95,
-   "pushed": "2026-12-19T16:54:05Z",
+   "pushed": "2026-12-19T21:08:55Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 75,
-   "pushed": "2026-12-19T15:13:35Z",
+   "stars": 77,
+   "pushed": "2026-12-19T20:45:22Z",
    "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
@@ -56,16 +56,16 @@
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
+   "repo": "evaildev/vodka-evail",
+   "stars": 13,
+   "pushed": "2026-12-19T22:02:24Z",
+   "desc": "Evail's DriveHUD (formerly Evail Speedometer): a speedometer in four styles, your GPS route in the HUD and as turn arrows in the world, a ke"
+  },
+  {
    "repo": "Bormotos/Simple-VI",
    "stars": 2,
    "pushed": "2026-12-18T11:50:34Z",
    "desc": "One launcher for every GTA VI PC project: CNF/Larp, VODKA, Clancy, Mothercore, Funk and more. Main page: git.gtahub.st/Bormotos/Simple-VI"
-  },
-  {
-   "repo": "Elgeryy1/ocaso",
-   "stars": 2,
-   "pushed": "2026-12-19T18:02:16Z",
-   "desc": "Easy launcher for GTA VI PC ports (LarpCity, VODKA, Darner, ReVIctory): one-click setup, a mod store, bring your Xbox/PS5 save, guided co-op"
   }
  ]
 }
