@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:18",
+ "updated": "2026-12-20T19:20",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,57 +15,45 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1274,
+   "stars": 1277,
    "pushed": "2026-12-19T17:47:39Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-20T11:57:32Z",
+   "pushed": "2026-12-20T17:10:14Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 100,
-   "pushed": "2026-12-20T04:11:54Z",
+   "pushed": "2026-12-20T19:11:25Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
-   "stars": 95,
-   "pushed": "2026-12-20T11:56:52Z",
+   "stars": 96,
+   "pushed": "2026-12-20T17:10:32Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
+  },
+  {
+   "repo": "dliedke/gta6master-vodka",
+   "stars": 83,
+   "pushed": "2026-12-20T17:38:36Z",
+   "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 30,
-   "pushed": "2026-12-19T18:54:10Z",
+   "pushed": "2026-12-20T15:32:54Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
-  },
-  {
-   "repo": "noburuboer/gta6-no-honor",
-   "stars": 8,
-   "pushed": "2026-12-20T11:20:59Z",
-   "desc": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Se"
   },
   {
    "repo": "portwatch-6/portwatch",
    "stars": 4,
    "pushed": "2026-12-20T10:19:41Z",
    "desc": "portwatch open-source GTA VI PC port leaderboard and Python scout tracker monitoring 45 community static recompilation, binary translation, "
-  },
-  {
-   "repo": "tunczzz/leonida-menu-pc",
-   "stars": 3,
-   "pushed": "2026-12-20T11:34:42Z",
-   "desc": "Leonida Menu v0.7 PC port for GTA VI on VODKA + VISE (Luau). Original PS5 menu by AlexZero."
-  },
-  {
-   "repo": "noburuboer/gta6-honor-editor",
-   "stars": 2,
-   "pushed": "2026-12-20T11:41:36Z",
-   "desc": "Honor Editor: pick Jason's and Lucia's criminal profile in the menu. A VISE mod for GTA VI's honor system - any PC port runner, one-click Ea"
   }
  ]
 }
