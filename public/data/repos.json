@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:20",
+ "updated": "2026-12-21T00:24",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,38 +15,44 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1277,
+   "stars": 1281,
    "pushed": "2026-12-19T17:47:39Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
+   "repo": "PostLoaderPlant/GTA-VI-PC",
+   "stars": 489,
+   "pushed": "2026-12-20T21:34:04Z",
+   "desc": "GTA VI PC PORT "
+  },
+  {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-20T17:10:14Z",
+   "pushed": "2026-12-20T21:19:14Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 100,
-   "pushed": "2026-12-20T19:11:25Z",
+   "stars": 99,
+   "pushed": "2026-12-21T00:11:43Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 96,
-   "pushed": "2026-12-20T17:10:32Z",
+   "pushed": "2026-12-20T21:24:54Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 83,
+   "stars": 86,
    "pushed": "2026-12-20T17:38:36Z",
    "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "sunsetcomp/LarpX",
-   "stars": 30,
-   "pushed": "2026-12-20T15:32:54Z",
+   "stars": 32,
+   "pushed": "2026-12-20T21:53:24Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
