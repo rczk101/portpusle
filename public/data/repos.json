@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:24",
+ "updated": "2026-12-21T10:36",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,44 +15,50 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1281,
+   "stars": 1282,
    "pushed": "2026-12-19T17:47:39Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
-   "repo": "PostLoaderPlant/GTA-VI-PC",
-   "stars": 489,
-   "pushed": "2026-12-20T21:34:04Z",
-   "desc": "GTA VI PC PORT "
-  },
-  {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-20T21:19:14Z",
+   "pushed": "2026-12-21T08:37:59Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
+   "repo": "liquidhammertypify/GTA-6-KytyPS5-GTA6-GTAVI",
+   "stars": 151,
+   "pushed": "2026-12-21T09:09:32Z",
+   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5"
+  },
+  {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 99,
-   "pushed": "2026-12-21T00:11:43Z",
+   "stars": 101,
+   "pushed": "2026-12-21T08:11:50Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 96,
-   "pushed": "2026-12-20T21:24:54Z",
+   "pushed": "2026-12-21T05:13:58Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 86,
-   "pushed": "2026-12-20T17:38:36Z",
+   "stars": 92,
+   "pushed": "2026-12-21T03:15:10Z",
    "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
+   "repo": "Sumo1433/SumoNoir-Achievements",
+   "stars": 44,
+   "pushed": "2026-12-21T08:45:55Z",
+   "desc": "SumoNoir Achievements: unlock notifications, a progress list and the 100% checklist for the GTA VI ports / плашки, список и чек-лист 100% дл"
+  },
+  {
    "repo": "sunsetcomp/LarpX",
-   "stars": 32,
-   "pushed": "2026-12-20T21:53:24Z",
+   "stars": 33,
+   "pushed": "2026-12-21T07:18:44Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
