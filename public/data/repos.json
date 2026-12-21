@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:36",
+ "updated": "2026-12-21T21:04",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,46 +14,34 @@
  },
  "candidates": [
   {
-   "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1282,
-   "pushed": "2026-12-19T17:47:39Z",
-   "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
-  },
-  {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-21T08:37:59Z",
+   "pushed": "2026-12-21T18:45:32Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
-   "repo": "liquidhammertypify/GTA-6-KytyPS5-GTA6-GTAVI",
-   "stars": 151,
-   "pushed": "2026-12-21T09:09:32Z",
-   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5"
+   "repo": "Guernica4u/GTA6-PC-Port-Archive",
+   "stars": 102,
+   "pushed": "2026-12-21T18:12:26Z",
+   "desc": "An archive of information about the Greater Toronto Area "
   },
   {
-   "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 101,
-   "pushed": "2026-12-21T08:11:50Z",
-   "desc": "An archive of information about the Greater Toronto Area "
+   "repo": "dliedke/gta6master-vodka",
+   "stars": 97,
+   "pushed": "2026-12-21T20:09:32Z",
+   "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 96,
-   "pushed": "2026-12-21T05:13:58Z",
+   "pushed": "2026-12-21T15:47:39Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
-   "repo": "dliedke/gta6master-vodka",
-   "stars": 92,
-   "pushed": "2026-12-21T03:15:10Z",
-   "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
-  },
-  {
-   "repo": "Sumo1433/SumoNoir-Achievements",
-   "stars": 44,
-   "pushed": "2026-12-21T08:45:55Z",
-   "desc": "SumoNoir Achievements: unlock notifications, a progress list and the 100% checklist for the GTA VI ports / плашки, список и чек-лист 100% дл"
+   "repo": "VI-MP/VI-MP",
+   "stars": 58,
+   "pushed": "2026-12-21T20:21:11Z",
+   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
   },
   {
    "repo": "sunsetcomp/LarpX",
@@ -62,10 +50,28 @@
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
+   "repo": "noburuboer/gta6-no-honor",
+   "stars": 9,
+   "pushed": "2026-12-21T15:27:08Z",
+   "desc": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Se"
+  },
+  {
    "repo": "portwatch-6/portwatch",
-   "stars": 4,
+   "stars": 5,
    "pushed": "2026-12-20T10:19:41Z",
    "desc": "portwatch open-source GTA VI PC port leaderboard and Python scout tracker monitoring 45 community static recompilation, binary translation, "
+  },
+  {
+   "repo": "linkoovosh/LA-Port",
+   "stars": 3,
+   "pushed": "2026-12-21T20:22:20Z",
+   "desc": "L/A Port (LinkoArts): GTA VI PC build on larp + VODKA with its own launcher. Auto settings, F10 settings, one-click mods, online/RP via MurC"
+  },
+  {
+   "repo": "noburuboer/gta6-honor-editor",
+   "stars": 2,
+   "pushed": "2026-12-21T15:27:22Z",
+   "desc": "Honor Editor: pick Jason's and Lucia's criminal profile in the menu. A VISE mod for GTA VI's honor system - any PC port runner, one-click Ea"
   }
  ]
 }
