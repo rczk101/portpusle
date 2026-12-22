@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:04",
+ "updated": "2026-12-22T02:40",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,33 +14,39 @@
  },
  "candidates": [
   {
+   "repo": "pixl27/ProjectReCity",
+   "stars": 330,
+   "pushed": "2026-12-20T17:22:39Z",
+   "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
+  },
+  {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-21T18:45:32Z",
+   "pushed": "2026-12-22T01:16:10Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 102,
-   "pushed": "2026-12-21T18:12:26Z",
+   "pushed": "2026-12-22T02:12:11Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 97,
+   "stars": 99,
    "pushed": "2026-12-21T20:09:32Z",
    "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
-   "stars": 96,
-   "pushed": "2026-12-21T15:47:39Z",
+   "stars": 69,
+   "pushed": "2026-12-22T00:22:21Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 58,
-   "pushed": "2026-12-21T20:21:11Z",
+   "stars": 59,
+   "pushed": "2026-12-22T02:28:02Z",
    "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
   },
   {
@@ -50,28 +56,16 @@
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
-   "repo": "noburuboer/gta6-no-honor",
-   "stars": 9,
-   "pushed": "2026-12-21T15:27:08Z",
-   "desc": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Se"
-  },
-  {
-   "repo": "portwatch-6/portwatch",
-   "stars": 5,
-   "pushed": "2026-12-20T10:19:41Z",
-   "desc": "portwatch open-source GTA VI PC port leaderboard and Python scout tracker monitoring 45 community static recompilation, binary translation, "
+   "repo": "haruzitz/six-apples-launcher",
+   "stars": 4,
+   "pushed": "2026-12-22T01:36:51Z",
+   "desc": "Six Apples Launcher for Windows (GTA VI PC) | Real-Time Live Sync across every port, 1-click builds, dual mod store, Steam-style achievement"
   },
   {
    "repo": "linkoovosh/LA-Port",
    "stars": 3,
-   "pushed": "2026-12-21T20:22:20Z",
+   "pushed": "2026-12-22T01:11:39Z",
    "desc": "L/A Port (LinkoArts): GTA VI PC build on larp + VODKA with its own launcher. Auto settings, F10 settings, one-click mods, online/RP via MurC"
-  },
-  {
-   "repo": "noburuboer/gta6-honor-editor",
-   "stars": 2,
-   "pushed": "2026-12-21T15:27:22Z",
-   "desc": "Honor Editor: pick Jason's and Lucia's criminal profile in the menu. A VISE mod for GTA VI's honor system - any PC port runner, one-click Ea"
   }
  ]
 }
