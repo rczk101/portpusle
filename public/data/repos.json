@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:20",
+ "updated": "2026-12-23T01:24",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,45 +14,51 @@
  },
  "candidates": [
   {
+   "repo": "urbanbeetlestuff/gta-6-density",
+   "stars": 313,
+   "pushed": "2026-12-23T00:22:36Z",
+   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
+  },
+  {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-22T16:33:44Z",
+   "pushed": "2026-12-22T21:50:47Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
+  },
+  {
+   "repo": "dliedke/gta6master-vodka",
+   "stars": 105,
+   "pushed": "2026-12-22T22:22:51Z",
+   "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 102,
-   "pushed": "2026-12-22T17:12:13Z",
+   "pushed": "2026-12-23T00:11:23Z",
    "desc": "An archive of information about the Greater Toronto Area "
-  },
-  {
-   "repo": "dliedke/gta6master-vodka",
-   "stars": 100,
-   "pushed": "2026-12-22T19:06:40Z",
-   "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
-  },
-  {
-   "repo": "NeutronDustPillage/GTA6-Leonida-PC-Research",
-   "stars": 77,
-   "pushed": "2026-12-22T06:09:52Z",
-   "desc": "GTA 6 Vice City PC Port explores Windows porting concepts, including graphics, performance, controllers, and runtime compatibility."
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 69,
-   "pushed": "2026-12-22T13:50:48Z",
+   "pushed": "2026-12-22T23:49:05Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
+   "repo": "VI-MP/VI-MP",
+   "stars": 62,
+   "pushed": "2026-12-23T01:16:17Z",
+   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
+  },
+  {
    "repo": "sunsetcomp/LarpX",
-   "stars": 33,
+   "stars": 34,
    "pushed": "2026-12-22T18:31:32Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
    "repo": "JAlquezar/ScarlettLauncher",
    "stars": 3,
-   "pushed": "2026-12-22T19:18:17Z",
+   "pushed": "2026-12-22T23:32:52Z",
    "desc": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-"
   }
  ]
