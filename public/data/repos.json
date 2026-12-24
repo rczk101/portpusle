@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:24",
+ "updated": "2026-12-24T18:44",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,52 +14,64 @@
  },
  "candidates": [
   {
-   "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1352,
-   "pushed": "2026-12-23T21:49:39Z",
-   "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
+   "repo": "curveparakeetstudio/PC-PORT-GTA-VI",
+   "stars": 773,
+   "pushed": "2026-12-24T16:20:44Z",
+   "desc": "Gta VI Pc Port 2026 pre-configured environment for seamless desktop software utility deployment."
   },
   {
-   "repo": "LuckyHead11/ViceLauncher",
-   "stars": 409,
-   "pushed": "2026-12-24T08:56:44Z",
-   "desc": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy, with a built-i"
+   "repo": "BronzeBoxerDuct/GTA-6-KytyPS5-GTA6-GTAVI",
+   "stars": 460,
+   "pushed": "2026-12-24T16:43:51Z",
+   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5"
   },
   {
-   "repo": "urbanbeetlestuff/gta-6-density",
-   "stars": 300,
-   "pushed": "2026-12-24T06:37:59Z",
-   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
+   "repo": "pixl27/ProjectReCity",
+   "stars": 333,
+   "pushed": "2026-12-24T16:03:23Z",
+   "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-24T03:03:51Z",
+   "pushed": "2026-12-24T18:30:55Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
-   "repo": "dliedke/gta6master-vodka",
-   "stars": 125,
-   "pushed": "2026-12-24T02:41:57Z",
-   "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
+   "repo": "Guernica4u/GTA6-PC-Port-Archive",
+   "stars": 104,
+   "pushed": "2026-12-24T16:11:33Z",
+   "desc": "An archive of information about the Greater Toronto Area "
   },
   {
-   "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 103,
-   "pushed": "2026-12-24T04:11:23Z",
-   "desc": "An archive of information about the Greater Toronto Area "
+   "repo": "AntiDajjal/m0-mod-menu",
+   "stars": 63,
+   "pushed": "2026-12-24T16:49:49Z",
+   "desc": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performanc"
   },
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 34,
-   "pushed": "2026-12-23T18:45:12Z",
+   "pushed": "2026-12-24T17:49:41Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
+  },
+  {
+   "repo": "lethaltoast/FruitBowl",
+   "stars": 12,
+   "pushed": "2026-12-24T18:39:51Z",
+   "desc": "FruitBowl (Vodka port of FruitBasket) + iFruit IRL Phone Companion for GTA VI"
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 3,
-   "pushed": "2026-12-24T05:50:15Z",
+   "pushed": "2026-12-24T13:40:25Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
+  },
+  {
+   "repo": "JAlquezar/ScarlettLauncher",
+   "stars": 3,
+   "pushed": "2026-12-24T18:30:36Z",
+   "desc": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-"
   }
  ]
 }
