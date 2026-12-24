@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:28",
+ "updated": "2026-12-24T10:24",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,32 +15,38 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1345,
+   "stars": 1352,
    "pushed": "2026-12-23T21:49:39Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
+   "repo": "LuckyHead11/ViceLauncher",
+   "stars": 409,
+   "pushed": "2026-12-24T08:56:44Z",
+   "desc": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy, with a built-i"
+  },
+  {
    "repo": "urbanbeetlestuff/gta-6-density",
-   "stars": 293,
-   "pushed": "2026-12-24T00:25:10Z",
+   "stars": 300,
+   "pushed": "2026-12-24T06:37:59Z",
    "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-23T22:42:52Z",
+   "pushed": "2026-12-24T03:03:51Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 115,
-   "pushed": "2026-12-24T00:07:38Z",
+   "stars": 125,
+   "pushed": "2026-12-24T02:41:57Z",
    "desc": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "stars": 103,
-   "pushed": "2026-12-24T01:11:36Z",
+   "pushed": "2026-12-24T04:11:23Z",
    "desc": "An archive of information about the Greater Toronto Area "
   },
   {
@@ -50,34 +56,10 @@
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
-   "repo": "haruzitz/six-apples-launcher",
-   "stars": 4,
-   "pushed": "2026-12-24T00:07:49Z",
-   "desc": "Six Apples Launcher (GTA VI PC) | Bundled Corote v1.0.0 Port, Six Apples Trainer v2.0.1, Real-Time Live Sync, Triple Mod Store & Local Achie"
-  },
-  {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 3,
-   "pushed": "2026-12-23T22:47:40Z",
+   "pushed": "2026-12-24T05:50:15Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
-  },
-  {
-   "repo": "noburuboer/gta6-honor-editor",
-   "stars": 3,
-   "pushed": "2026-12-23T12:05:57Z",
-   "desc": "Honor Editor: pick Jason's and Lucia's criminal profile in the menu. A VISE mod for GTA VI's honor system - any PC port runner, one-click Ea"
-  },
-  {
-   "repo": "johnnybarroso/ps5-fgng-gta6-ppsa01547",
-   "stars": 2,
-   "pushed": "2026-12-23T23:41:51Z",
-   "desc": "Community port of FGNG for GTA VI (PPSA01547) version 01.003.001."
-  },
-  {
-   "repo": "RaulKong878/gta6-real-car-logos-pengvin",
-   "stars": 2,
-   "pushed": "2026-12-23T23:40:35Z",
-   "desc": "Native Linux/PengVIn (ABI v1.4) port of Real Car Logos for GTA VI — real car badges & names for 168 vehicles, applied in memory via .carpatc"
   }
  ]
 }
