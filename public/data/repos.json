@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:21",
+ "updated": "2026-12-25T10:34",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -16,50 +16,38 @@
   {
    "repo": "pixl27/ProjectReCity",
    "stars": 333,
-   "pushed": "2026-12-24T16:03:23Z",
+   "pushed": "2026-12-25T09:59:56Z",
    "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-24T23:23:01Z",
+   "pushed": "2026-12-25T08:29:12Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
-   "repo": "Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 104,
-   "pushed": "2026-12-25T00:11:26Z",
-   "desc": "An archive of information about the Greater Toronto Area "
-  },
-  {
-   "repo": "VI-MP/VI-MP",
-   "stars": 74,
-   "pushed": "2026-12-25T01:19:37Z",
-   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
+   "repo": "RogueJouninTower/gta-6-density",
+   "stars": 167,
+   "pushed": "2026-12-25T03:50:27Z",
+   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
   },
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 34,
-   "pushed": "2026-12-24T17:49:41Z",
+   "pushed": "2026-12-25T10:06:50Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
-  },
-  {
-   "repo": "RogueJouninTower/gta-6-density",
-   "stars": 27,
-   "pushed": "2026-12-24T20:31:02Z",
-   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
-  },
-  {
-   "repo": "anachronic-build/anachronic",
-   "stars": 9,
-   "pushed": "2026-12-24T22:46:08Z",
-   "desc": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an X"
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 3,
-   "pushed": "2026-12-24T22:43:36Z",
+   "pushed": "2026-12-25T05:41:36Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
+  },
+  {
+   "repo": "RaulKong878/gta6-real-car-logos-pengvin",
+   "stars": 2,
+   "pushed": "2026-12-25T08:16:48Z",
+   "desc": "Native Linux/PengVIn (ABI v1.4) port of Real Car Logos for GTA VI — real car badges & names for 168 vehicles, applied in memory via .carpatc"
   }
  ]
 }
