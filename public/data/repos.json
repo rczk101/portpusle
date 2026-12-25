@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:34",
+ "updated": "2026-12-25T18:43",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,39 +15,45 @@
  "candidates": [
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 333,
-   "pushed": "2026-12-25T09:59:56Z",
+   "stars": 331,
+   "pushed": "2026-12-25T10:41:30Z",
    "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-25T08:29:12Z",
+   "pushed": "2026-12-25T13:23:42Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "RogueJouninTower/gta-6-density",
-   "stars": 167,
-   "pushed": "2026-12-25T03:50:27Z",
+   "stars": 168,
+   "pushed": "2026-12-25T12:48:53Z",
    "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
   },
   {
+   "repo": "VI-MP/VI-MP",
+   "stars": 76,
+   "pushed": "2026-12-25T18:40:47Z",
+   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
+  },
+  {
+   "repo": "AntiDajjal/m0-mod-menu",
+   "stars": 65,
+   "pushed": "2026-12-25T18:14:43Z",
+   "desc": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performanc"
+  },
+  {
    "repo": "sunsetcomp/LarpX",
-   "stars": 34,
-   "pushed": "2026-12-25T10:06:50Z",
+   "stars": 33,
+   "pushed": "2026-12-25T10:41:42Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 3,
-   "pushed": "2026-12-25T05:41:36Z",
+   "pushed": "2026-12-25T13:30:19Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
-  },
-  {
-   "repo": "RaulKong878/gta6-real-car-logos-pengvin",
-   "stars": 2,
-   "pushed": "2026-12-25T08:16:48Z",
-   "desc": "Native Linux/PengVIn (ABI v1.4) port of Real Car Logos for GTA VI — real car badges & names for 168 vehicles, applied in memory via .carpatc"
   }
  ]
 }
