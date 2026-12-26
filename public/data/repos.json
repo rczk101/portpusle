@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:11",
+ "updated": "2026-12-26T09:59",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -16,13 +16,13 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-25T23:47:24Z",
+   "pushed": "2026-12-26T05:16:46Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "RogueJouninTower/gta-6-density",
    "stars": 168,
-   "pushed": "2026-12-25T22:18:02Z",
+   "pushed": "2026-12-26T03:47:49Z",
    "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
   },
   {
@@ -34,8 +34,20 @@
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 3,
-   "pushed": "2026-12-25T22:43:07Z",
+   "pushed": "2026-12-26T05:37:06Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
+  },
+  {
+   "repo": "johnnybarroso/ps5-fgng-gta6-ppsa01547",
+   "stars": 2,
+   "pushed": "2026-12-26T06:14:18Z",
+   "desc": "Community port of FGNG for GTA VI (PPSA01547) version 01.003.001."
+  },
+  {
+   "repo": "RaulKong878/gta6-real-car-logos-pengvin",
+   "stars": 2,
+   "pushed": "2026-12-26T04:50:46Z",
+   "desc": "Native Linux/PengVIn (ABI v1.4+) port of Real Car Logos for GTA VI — real car badges & names for 168 vehicles, applied in memory via .carpat"
   }
  ]
 }
