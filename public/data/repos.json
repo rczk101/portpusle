@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:59",
+ "updated": "2026-12-26T17:40",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -16,38 +16,56 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-26T05:16:46Z",
+   "pushed": "2026-12-26T12:42:23Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "RogueJouninTower/gta-6-density",
    "stars": 168,
-   "pushed": "2026-12-26T03:47:49Z",
+   "pushed": "2026-12-26T12:06:36Z",
    "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
   },
   {
    "repo": "sunsetcomp/LarpX",
-   "stars": 33,
-   "pushed": "2026-12-25T10:41:42Z",
+   "stars": 32,
+   "pushed": "2026-12-26T13:14:05Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
+  },
+  {
+   "repo": "noburuboer/gta6-no-honor",
+   "stars": 16,
+   "pushed": "2026-12-26T14:41:11Z",
+   "desc": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Se"
+  },
+  {
+   "repo": "lethaltoast/FruitBowl",
+   "stars": 12,
+   "pushed": "2026-12-26T16:18:24Z",
+   "desc": "FruitBowl (PC port of FruitBasket) + iFruit IRL Phone Companion for GTA VI"
+  },
+  {
+   "repo": "noburuboer/gta6-no-relationship",
+   "stars": 3,
+   "pushed": "2026-12-26T14:41:13Z",
+   "desc": "No Relationship: Jason and Lucia stay Hot Together. A VISE mod for GTA VI's relationship - any PC port runner, one-click Easy Setup."
+  },
+  {
+   "repo": "noburuboer/gta6-honor-editor",
+   "stars": 3,
+   "pushed": "2026-12-26T14:41:13Z",
+   "desc": "Honor Editor: pick Jason's and Lucia's criminal profile in the menu. A VISE mod for GTA VI's honor system - any PC port runner, one-click Ea"
   },
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 3,
-   "pushed": "2026-12-26T05:37:06Z",
+   "pushed": "2026-12-26T12:49:34Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
-   "repo": "johnnybarroso/ps5-fgng-gta6-ppsa01547",
+   "repo": "noburuboer/gta6-relationship-editor",
    "stars": 2,
-   "pushed": "2026-12-26T06:14:18Z",
-   "desc": "Community port of FGNG for GTA VI (PPSA01547) version 01.003.001."
-  },
-  {
-   "repo": "RaulKong878/gta6-real-car-logos-pengvin",
-   "stars": 2,
-   "pushed": "2026-12-26T04:50:46Z",
-   "desc": "Native Linux/PengVIn (ABI v1.4+) port of Real Car Logos for GTA VI — real car badges & names for 168 vehicles, applied in memory via .carpat"
+   "pushed": "2026-12-26T14:41:25Z",
+   "desc": "Relationship Editor: pick Jason and Lucia's relationship in the menu. A VISE mod for GTA VI - any PC port runner, one-click Easy Setup."
   }
  ]
 }
