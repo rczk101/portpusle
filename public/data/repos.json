@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:18",
+ "updated": "2026-12-27T19:47",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,28 +14,22 @@
  },
  "candidates": [
   {
-   "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1386,
-   "pushed": "2026-12-26T23:57:41Z",
-   "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
+   "repo": "GraphTsuchikageClaim/PORT-GTA-VI",
+   "stars": 1629,
+   "pushed": "2026-12-27T16:59:54Z",
+   "desc": "GTA VI PORT for PC (One-Click)"
   },
   {
-   "repo": "RogueJouninTower/gta-6-density",
-   "stars": 727,
-   "pushed": "2026-12-27T12:20:45Z",
-   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
+   "repo": "LuckyHead11/ViceLauncher",
+   "stars": 568,
+   "pushed": "2026-12-27T19:04:21Z",
+   "desc": "A fast, stable launcher for GTA PC ports, made in Rust. Install, update and play them on Windows, Linux and Steam Deck, with mods, saves, co"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-27T08:29:48Z",
+   "pushed": "2026-12-27T15:57:47Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
-  },
-  {
-   "repo": "VI-MP/VI-MP",
-   "stars": 79,
-   "pushed": "2026-12-27T11:55:45Z",
-   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
   },
   {
    "repo": "sunsetcomp/LarpX",
@@ -44,15 +38,9 @@
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
-   "repo": "PhantomIndustrial/KicyPS5",
-   "stars": 3,
-   "pushed": "2026-12-27T12:59:37Z",
-   "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
-  },
-  {
    "repo": "JAlquezar/ScarlettLauncher",
    "stars": 3,
-   "pushed": "2026-12-27T12:24:37Z",
+   "pushed": "2026-12-27T18:39:13Z",
    "desc": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-"
   }
  ]
