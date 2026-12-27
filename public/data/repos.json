@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:46",
+ "updated": "2026-12-27T13:18",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,32 +15,26 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1382,
+   "stars": 1386,
    "pushed": "2026-12-26T23:57:41Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
-   "repo": "LuckyHead11/ViceLauncher",
-   "stars": 465,
-   "pushed": "2026-12-27T04:22:02Z",
-   "desc": "A fast, stable launcher for GTA PC ports, made in Rust. Install, update and play them on Windows, Linux and Steam Deck, with mods, saves, co"
+   "repo": "RogueJouninTower/gta-6-density",
+   "stars": 727,
+   "pushed": "2026-12-27T12:20:45Z",
+   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-27T01:17:28Z",
+   "pushed": "2026-12-27T08:29:48Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
-   "repo": "RogueJouninTower/gta-6-density",
-   "stars": 168,
-   "pushed": "2026-12-27T03:23:25Z",
-   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
-  },
-  {
    "repo": "VI-MP/VI-MP",
-   "stars": 77,
-   "pushed": "2026-12-27T05:35:10Z",
+   "stars": 79,
+   "pushed": "2026-12-27T11:55:45Z",
    "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
   },
   {
@@ -52,20 +46,14 @@
   {
    "repo": "PhantomIndustrial/KicyPS5",
    "stars": 3,
-   "pushed": "2026-12-27T05:27:48Z",
+   "pushed": "2026-12-27T12:59:37Z",
    "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
-   "repo": "noburuboer/gta6-no-relationship",
+   "repo": "JAlquezar/ScarlettLauncher",
    "stars": 3,
-   "pushed": "2026-12-26T14:41:13Z",
-   "desc": "No Relationship: Jason and Lucia stay Hot Together. A VISE mod for GTA VI's relationship - any PC port runner, one-click Easy Setup."
-  },
-  {
-   "repo": "noburuboer/gta6-relationship-editor",
-   "stars": 2,
-   "pushed": "2026-12-26T14:41:25Z",
-   "desc": "Relationship Editor: pick Jason and Lucia's relationship in the menu. A VISE mod for GTA VI - any PC port runner, one-click Easy Setup."
+   "pushed": "2026-12-27T12:24:37Z",
+   "desc": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-"
   }
  ]
 }
