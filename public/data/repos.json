@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:47",
+ "updated": "2026-12-28T01:06",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,33 +14,39 @@
  },
  "candidates": [
   {
-   "repo": "GraphTsuchikageClaim/PORT-GTA-VI",
-   "stars": 1629,
-   "pushed": "2026-12-27T16:59:54Z",
-   "desc": "GTA VI PORT for PC (One-Click)"
+   "repo": "RogueJouninTower/gta-6-density",
+   "stars": 771,
+   "pushed": "2026-12-27T21:40:56Z",
+   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
   },
   {
    "repo": "LuckyHead11/ViceLauncher",
-   "stars": 568,
-   "pushed": "2026-12-27T19:04:21Z",
+   "stars": 585,
+   "pushed": "2026-12-27T22:22:40Z",
    "desc": "A fast, stable launcher for GTA PC ports, made in Rust. Install, update and play them on Windows, Linux and Steam Deck, with mods, saves, co"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushed": "2026-12-27T15:57:47Z",
+   "pushed": "2026-12-28T00:47:25Z",
    "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 32,
-   "pushed": "2026-12-26T13:14:05Z",
+   "pushed": "2026-12-27T22:55:52Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
+  },
+  {
+   "repo": "PhantomIndustrial/KicyPS5",
+   "stars": 3,
+   "pushed": "2026-12-27T22:03:32Z",
+   "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
   },
   {
    "repo": "JAlquezar/ScarlettLauncher",
    "stars": 3,
-   "pushed": "2026-12-27T18:39:13Z",
+   "pushed": "2026-12-27T23:17:58Z",
    "desc": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-"
   }
  ]
