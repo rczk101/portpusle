@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:08",
+ "updated": "2026-12-29T17:16",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,34 +14,22 @@
  },
  "candidates": [
   {
-   "repo": "PowerSkyJinx/gta-6-density",
-   "stars": 924,
-   "pushed": "2026-12-29T04:52:57Z",
-   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS"
+   "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+   "stars": 1409,
+   "pushed": "2026-12-29T11:24:21Z",
+   "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
-   "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-   "stars": 168,
-   "pushed": "2026-12-29T06:53:37Z",
-   "desc": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
+   "repo": "pixl27/ProjectReCity",
+   "stars": 331,
+   "pushed": "2026-12-29T08:51:21Z",
+   "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 30,
    "pushed": "2026-12-27T22:55:52Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
-  },
-  {
-   "repo": "PhantomIndustrial/KicyPS5",
-   "stars": 3,
-   "pushed": "2026-12-29T01:44:46Z",
-   "desc": "GTA 6 PC Port 100 FPS Addons 2026 — FPS Boost Pack, Mod Menu, Graphics Presets. Run ModBay.exe and play GTA 6 on your PC at up to 100 FPS. W"
-  },
-  {
-   "repo": "XxxX0MZ/XI-MOD",
-   "stars": 2,
-   "pushed": "2026-12-29T03:35:14Z",
-   "desc": "GTAVIMOD (XI MOD) — 有史以来最强的 Windows 全游戏 Mod 管理器，深度支持 GTA VI 移植版/PC 兼容环境与所有库内游戏：实时搜索 Nexus/Thunderstore、一键下载导入、自动翻译、存档备份、查毒与自动更新。 The most po"
   }
  ]
 }
