@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:16",
+ "updated": "2026-12-29T23:39",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,15 +15,9 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1409,
+   "stars": 1413,
    "pushed": "2026-12-29T11:24:21Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
-  },
-  {
-   "repo": "pixl27/ProjectReCity",
-   "stars": 331,
-   "pushed": "2026-12-29T08:51:21Z",
-   "desc": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "sunsetcomp/LarpX",
