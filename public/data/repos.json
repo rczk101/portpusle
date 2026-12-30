@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:29",
+ "updated": "2026-12-30T17:00",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -14,16 +14,58 @@
  },
  "candidates": [
   {
+   "repo": "Crystalfutitle/GTA-6-PC-PORT",
+   "stars": 1463,
+   "pushed": "2026-12-30T14:06:20Z",
+   "desc": ""
+  },
+  {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1415,
+   "stars": 1422,
    "pushed": "2026-12-29T11:24:21Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
+   "repo": "SmokeSpinnerLine19/GTA-6-KytyPS5-GTA6-GTAVI",
+   "stars": 1039,
+   "pushed": "2026-12-30T13:46:24Z",
+   "desc": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5"
+  },
+  {
+   "repo": "VI-MP/VI-MP",
+   "stars": 81,
+   "pushed": "2026-12-30T15:59:08Z",
+   "desc": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any"
+  },
+  {
+   "repo": "MetalShipper/gta-6-pc",
+   "stars": 70,
+   "pushed": "2026-12-30T16:45:15Z",
+   "desc": "GTA 6 PC Port - portable package focused on clean installs, independent profile trees and predictable startup on modern Windows hosts."
+  },
+  {
+   "repo": "KongQiYiJin/gta-6-gta6-vodka-pc-port",
+   "stars": 54,
+   "pushed": "2026-12-30T16:38:08Z",
+   "desc": "GTA 6 Vodka PC Port portable launcher for Windows 10/11. Isolated profiles, side-by-side version folders and a clean x64 extract path for lo"
+  },
+  {
    "repo": "sunsetcomp/LarpX",
-   "stars": 30,
+   "stars": 29,
    "pushed": "2026-12-27T22:55:52Z",
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
+  },
+  {
+   "repo": "Native-Game-S/Snap",
+   "stars": 7,
+   "pushed": "2026-12-30T15:07:43Z",
+   "desc": "Snap — Native Windows D3D12 port of GTA VI (Xbox Series 1.0.2.1): build-time PE relinking, native D3D12/DXR backend, offline GFX10.3->SM 6.6"
+  },
+  {
+   "repo": "Ethan-Haque/gta6-manual-transmission",
+   "stars": 2,
+   "pushed": "2026-12-30T03:44:30Z",
+   "desc": "Manual transmission mod for GTA 6 on the PC recomp, made for controller and keyboard: clutch, stalling, rev matching and an in-game gauge. W"
   }
  ]
 }
