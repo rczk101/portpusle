@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:39",
+ "updated": "2026-12-30T06:29",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,7 +15,7 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1413,
+   "stars": 1415,
    "pushed": "2026-12-29T11:24:21Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
