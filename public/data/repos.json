@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:38",
+ "updated": "2026-12-31T06:23",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,9 +15,15 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1425,
+   "stars": 1429,
    "pushed": "2026-12-29T11:24:21Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
+  },
+  {
+   "repo": "KongQiYiJin/gta-6-gta6-vodka-pc-port",
+   "stars": 54,
+   "pushed": "2026-12-31T05:44:49Z",
+   "desc": "GTA 6 Vodka PC Port portable launcher for Windows 10/11. Isolated profiles, side-by-side version folders and a clean x64 extract path for lo"
   },
   {
    "repo": "sunsetcomp/LarpX",
@@ -26,9 +32,15 @@
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
+   "repo": "JAlquezar/ScarlettLauncher",
+   "stars": 3,
+   "pushed": "2026-12-31T06:13:32Z",
+   "desc": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-"
+  },
+  {
    "repo": "Ethan-Haque/gta6-manual-transmission",
    "stars": 2,
-   "pushed": "2026-12-30T22:19:24Z",
+   "pushed": "2026-12-31T00:41:34Z",
    "desc": "Manual transmission mod for GTA 6 on the PC recomp, made for controller and keyboard: clutch, stalling, rev matching and an in-game gauge. W"
   }
  ]
