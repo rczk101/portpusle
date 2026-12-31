@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:23",
+ "updated": "2026-12-31T17:13",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,14 +15,26 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1429,
-   "pushed": "2026-12-29T11:24:21Z",
+   "stars": 1433,
+   "pushed": "2026-12-31T16:03:15Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
+  },
+  {
+   "repo": "MetalShipper/gta-6-pc",
+   "stars": 70,
+   "pushed": "2026-12-31T11:49:53Z",
+   "desc": "GTA 6 PC Port - portable package focused on clean installs, independent profile trees and predictable startup on modern Windows hosts."
+  },
+  {
+   "repo": "AntiDajjal/m0-mod-menu",
+   "stars": 62,
+   "pushed": "2026-12-31T14:09:05Z",
+   "desc": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performanc"
   },
   {
    "repo": "KongQiYiJin/gta-6-gta6-vodka-pc-port",
    "stars": 54,
-   "pushed": "2026-12-31T05:44:49Z",
+   "pushed": "2026-12-31T16:40:13Z",
    "desc": "GTA 6 Vodka PC Port portable launcher for Windows 10/11. Isolated profiles, side-by-side version folders and a clean x64 extract path for lo"
   },
   {
@@ -32,10 +44,34 @@
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
+   "repo": "Native-Game-S/Snap",
+   "stars": 9,
+   "pushed": "2026-12-31T14:41:40Z",
+   "desc": "Snap — Native Windows D3D12 port of GTA VI (Xbox Series 1.0.2.1): build-time PE relinking, native D3D12/DXR backend, offline GFX10.3->SM 6.6"
+  },
+  {
+   "repo": "Nicknrss/VIceStation",
+   "stars": 8,
+   "pushed": "2026-12-31T12:47:12Z",
+   "desc": "The GTA 6 hub for your PC: ten ports in one app, plus the VIce Codex 100% guide, mods, multiplayer servers and saves. Unofficial fan project"
+  },
+  {
    "repo": "JAlquezar/ScarlettLauncher",
    "stars": 3,
-   "pushed": "2026-12-31T06:13:32Z",
+   "pushed": "2026-12-31T17:08:09Z",
    "desc": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-"
+  },
+  {
+   "repo": "Kertadz/Carbon-VI",
+   "stars": 3,
+   "pushed": "2026-12-31T15:35:15Z",
+   "desc": "Spotify integration for the GTA VI in-game smartphone on PC, designed for Vodka Port."
+  },
+  {
+   "repo": "SrWick190202/duvalbr",
+   "stars": 2,
+   "pushed": "2026-12-31T15:19:54Z",
+   "desc": "Open-source GTA 6 port for Windows: runs the Xbox Series version on PC, with its own launcher and real mouse and keyboard controls. Tested o"
   },
   {
    "repo": "Ethan-Haque/gta6-manual-transmission",
