@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:37",
+ "updated": "2027-01-01T06:56",
  "repos": {
   "DexNom/VIctory": {
    "status": "removed",
@@ -15,21 +15,27 @@
  "candidates": [
   {
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1434,
+   "stars": 1439,
    "pushed": "2026-12-31T16:03:15Z",
    "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoder"
   },
   {
    "repo": "MetalShipper/gta-6-pc",
    "stars": 70,
-   "pushed": "2026-12-31T19:22:28Z",
+   "pushed": "2027-01-01T01:05:50Z",
    "desc": "GTA 6 PC Port - portable package focused on clean installs, independent profile trees and predictable startup on modern Windows hosts."
   },
   {
    "repo": "KongQiYiJin/gta-6-gta6-vodka-pc-port",
    "stars": 54,
-   "pushed": "2026-12-31T23:27:05Z",
+   "pushed": "2027-01-01T06:55:52Z",
    "desc": "GTA 6 Vodka PC Port portable launcher for Windows 10/11. Isolated profiles, side-by-side version folders and a clean x64 extract path for lo"
+  },
+  {
+   "repo": "evaildev/DriveHUD",
+   "stars": 43,
+   "pushed": "2027-01-01T04:34:27Z",
+   "desc": "Evail's DriveHUD: a speedometer and GPS HUD mod for GTA VI on PC. Four styles, turn arrows in the world, a key panel and a small F3 menu. On"
   },
   {
    "repo": "sunsetcomp/LarpX",
@@ -38,39 +44,21 @@
    "desc": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and aut"
   },
   {
-   "repo": "abhi245y/ps5-panda-store",
-   "stars": 10,
-   "pushed": "2026-12-31T23:03:19Z",
-   "desc": "Unofficial PS5 port of the PandaMart mod for GTA VI story mode. Work in progress."
-  },
-  {
    "repo": "JAlquezar/ScarlettLauncher",
    "stars": 4,
-   "pushed": "2026-12-31T22:39:00Z",
+   "pushed": "2027-01-01T06:10:29Z",
    "desc": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-"
-  },
-  {
-   "repo": "Kertadz/Carbon-VI",
-   "stars": 3,
-   "pushed": "2026-12-31T20:45:54Z",
-   "desc": "Spotify integration for the GTA VI in-game smartphone on PC, designed for Vodka Port."
-  },
-  {
-   "repo": "SrWick190202/duvalbr",
-   "stars": 2,
-   "pushed": "2026-12-31T15:19:54Z",
-   "desc": "Open-source GTA 6 port for Windows: runs the Xbox Series version on PC, with its own launcher and real mouse and keyboard controls. Tested o"
   },
   {
    "repo": "Ethan-Haque/gta6-manual-transmission",
    "stars": 2,
-   "pushed": "2026-12-31T00:41:34Z",
+   "pushed": "2027-01-01T02:13:24Z",
    "desc": "Manual transmission mod for GTA 6 on the PC recomp, made for controller and keyboard: clutch, stalling, rev matching and an in-game gauge. W"
   },
   {
    "repo": "sambox433/gamer-bunker-br-gta6-port",
    "stars": 2,
-   "pushed": "2026-12-31T23:14:29Z",
+   "pushed": "2027-01-01T05:14:18Z",
    "desc": "Gamer Bunker BR v5.2 — GTA VI Lite Launcher (Win & Linux), Rádio Spotify F4, Novo F10 Rosa & Azul, 2.714 Skins Sem Loop, Limpar Polícia Tota"
   }
  ]
